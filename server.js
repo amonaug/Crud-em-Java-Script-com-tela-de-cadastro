@@ -96,7 +96,4 @@ app.listen(3000)
     -Listar todos os usuários
     -editar um usuário
     -delete usuário
-
-    dbuser
-    FZjRjvACwxpoJG2y
 */ 
